@@ -22,7 +22,7 @@
     - fallback-mnt-aur@repology
   licenses:
     - BSD
-- repo: fedora_39
+- repo: fedora_40
   subrepo: release
   srcname: asciigraph
   binnames:
@@ -32,8 +32,8 @@
     - asciigraph-debugsource
   visiblename: asciigraph
   version: 0.5.6
-  origversion: 0.5.6-2.fc39
-  status: outdated
+  origversion: 0.5.6-5.fc40
+  status: legacy
   summary: Makes lightweight ASCII line graphs
   licenses:
     - BSD-3-Clause
@@ -51,23 +51,6 @@
   version: 0.6.0
   origversion: 0.6.0-1.fc40
   status: outdated
-  summary: Makes lightweight ASCII line graphs
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - Unspecified
-- repo: fedora_40
-  subrepo: release
-  srcname: asciigraph
-  binnames:
-    - asciigraph
-    - golang-github-guptarohit-asciigraph-devel
-    - asciigraph-debuginfo
-    - asciigraph-debugsource
-  visiblename: asciigraph
-  version: 0.5.6
-  origversion: 0.5.6-5.fc40
-  status: legacy
   summary: Makes lightweight ASCII line graphs
   licenses:
     - BSD-3-Clause
@@ -225,6 +208,17 @@
   version: 0.7.3
   origversion: null
   status: outdated
+  summary: Lightweight ASCII line graph ╭┈╯ command line app
+  maintainers:
+    - marek.mahut@gmail.com
+  licenses:
+    - BSD-3-Clause
+- repo: nix_stable_26_11
+  srcname: asciigraph
+  visiblename: asciigraph
+  version: 0.10.0
+  origversion: null
+  status: newest
   summary: Lightweight ASCII line graph ╭┈╯ command line app
   maintainers:
     - marek.mahut@gmail.com
