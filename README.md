@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,106 · **Forks**: 126 · **Open issues**: 29 · **Contributors**: 19
+- **Stars**: 3,107 · **Forks**: 126 · **Open issues**: 29 · **Contributors**: 19
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 47 · **Open PRs**: 6 · **Closed issues**: 26 · **Open issues**: 3 · **Commits**: 197
+- **Releases**: 17 · **Merged PRs**: 47 · **Open PRs**: 7 · **Closed issues**: 26 · **Open issues**: 3 · **Commits**: 197
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 0 | 1 | 4 | 0 | 0 | 1 |
-| 90d | 2026-09-05 | 0 | 1 | 4 | 0 | 0 | 1 |
-| last180d | 2026-06-07 | 1 | 4 | 6 | 0 | 0 | 14 |
-| 360d | 2025-12-09 | 4 | 14 | 6 | 2 | 0 | 50 |
-| last720d | 2024-12-14 | 4 | 18 | 6 | 4 | 1 | 73 |
+| 30d | 2026-11-05 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-06 | 0 | 1 | 5 | 0 | 0 | 1 |
+| 90d | 2026-09-06 | 0 | 1 | 5 | 0 | 0 | 1 |
+| last180d | 2026-06-08 | 1 | 4 | 7 | 0 | 0 | 14 |
+| 360d | 2025-12-10 | 4 | 14 | 7 | 2 | 0 | 50 |
+| last720d | 2024-12-15 | 4 | 18 | 7 | 4 | 1 | 73 |
 
 ## Release assets
 
@@ -79,15 +79,6 @@ Lowest-scoring checks:
 | [asciigraph_0.10.0_Windows_i386.zip](https://github.com/guptarohit/asciigraph/releases/download/v0.10.0/asciigraph_0.10.0_Windows_i386.zip) | 874.5 KiB | `native/win/x64` |
 | [asciigraph_0.10.0_Windows_x86_64.zip](https://github.com/guptarohit/asciigraph/releases/download/v0.10.0/asciigraph_0.10.0_Windows_x86_64.zip) | 902.8 KiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **17** distros on [repology.org](https://repology.org/project/asciigraph). **4** are ✅ on the latest upstream release, **12** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Fedora rawhide | `0.10.0` | ✅ latest |
-| Nix unstable | `0.10.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for asciigraph lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `asciigraph` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -97,4 +88,4 @@ Install metadata for asciigraph lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:56:47Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:40:28Z._
